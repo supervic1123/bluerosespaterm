@@ -1,0 +1,2 @@
+# bluerosespaterm
+Terminos y condiciones
